@@ -1,0 +1,4 @@
+# Pins Selene and Lune versions. Run `aftman install` to fetch them.
+[tools]
+selene = "Kampfkarren/selene@0.27.1"
+lune = "lune-org/lune@0.8.9"

@@ -1,0 +1,12 @@
+# Build a small scene, look at it, move something, look again.
+part Ground [0,-0.5,0] [20,1,20] [90,140,90]
+part Tower [-3,2,0] [2,5,2] [200,120,60]
+part Roof [2,1,-2] [4,2,4] [180,60,60]
+camera [6,7,12] [0,1,0] 60
+shot 320 240
+set Tower Position [-3,4,0]
+shot 320 240
+tree
+input move 160 120
+input click 160 120 left
+step
